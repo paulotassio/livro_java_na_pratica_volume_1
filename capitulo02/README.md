@@ -1,0 +1,28 @@
+# Capítulo 2 — O ambiente de programação
+
+Projeto do NetBeans com os programas do Capítulo 2 de *Java na prática — Volume 1*.
+Abra esta pasta no NetBeans com **File → Open Project**. Para executar um exemplo,
+abra o arquivo e use **Run → Run File** (Shift+F6).
+
+| Arquivo ou pacote | Onde está no livro | Classes | Observação |
+|---|---|---|---|
+| `trechos/Trecho01.java` | Seção 2.4 — O primeiro projeto no NetBeans |  | fora do projeto |
+| `Exemplo01.java` | Seção 2.5 — O formato compacto: o seu primeiro programa |  |  |
+| `Exemplo02.java` | Seção 2.7 — Mostrando informações na tela |  |  |
+| `Exemplo03.java` | Seção 2.7 — Mostrando informações na tela |  |  |
+| `Exemplo04.java` | Seção 2.8 — Comentários |  |  |
+| `Exemplo05.java` | Seção 2.11 — Lendo mensagens de erro |  | não compila de propósito (fora do projeto) |
+| `Exemplo06.java` | Seção 2.11 — Lendo mensagens de erro |  | não compila de propósito (fora do projeto) |
+| `Exemplo07.java` | Seção 2.11 — Lendo mensagens de erro |  | termina com exceção de propósito |
+| `trechos/Trecho02.java` | Exercícios práticos, enunciado da questão 4 |  | fora do projeto |
+| `Questao1.java` | Gabarito, Questão 1 |  |  |
+| `Questao2.java` | Gabarito, Questão 2 |  |  |
+| `Questao3.java` | Gabarito, Questão 3 |  |  |
+| `Questao4.java` | Gabarito, Questão 4 |  |  |
+| `Questao5.java` | Gabarito, Questão 5 |  |  |
+
+- Programas de um arquivo só (formato compacto) ficam no pacote padrão: `src/main/java/ExemploNN.java`.
+- Programas com várias classes ficam cada um no seu pacote: `src/main/java/exemploNN/`. No livro, a linha `package` foi omitida; aqui ela aparece no início de cada arquivo.
+- As respostas dos exercícios são os arquivos e pacotes `QuestaoK` / `questaoK`.
+- `erros-de-compilacao/` e `trechos/` ficam fora do projeto de propósito: o NetBeans não compila essas pastas, e assim os erros mostrados no livro não atrapalham os outros exemplos.
+- Cada arquivo começa com um comentário que diz a seção do livro. Por isso, os números de linha nas mensagens de erro podem ser diferentes dos mostrados no livro.
